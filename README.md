@@ -17,5 +17,6 @@
 ## Available Years
 - 2022
 - 2023
+- 2026
 
 > NOTE: Work in progress
