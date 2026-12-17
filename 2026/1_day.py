@@ -3,7 +3,7 @@
 print("Advent of code Day 1 | 2026\n")
 import time
 
-with open("./input/day_1.in", "r") as f:
+with open("./input/1_day.in", "r") as f:
     data = [int(line.strip()) for line in f.readlines()]
 
 
